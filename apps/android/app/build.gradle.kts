@@ -123,7 +123,7 @@ dependencies {
 
     // YouTube extraction (on device)
     implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.27.1")
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
 
     // Local database
     implementation("androidx.room:room-runtime:2.8.5")
